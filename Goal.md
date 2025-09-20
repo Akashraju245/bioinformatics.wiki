@@ -1,0 +1,1 @@
+retrival of protein sequnce
